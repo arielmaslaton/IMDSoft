@@ -1,0 +1,52 @@
+[
+  {
+    "id": "note_001",
+    "source_type": "nurse_shift_note",
+    "raw_note": "0600 nursing note - Pt is 68yo M admitted 2 days ago for COPD exacerbation. Overnight c/o increased SOB and productive cough, yellow sputum. Pain 3/10 chest tightness. VS: HR 102, BP 138/88, RR 26, O2 sat 88% on 2L NC - increased to 4L, sat now 93%. Temp 38.1. Lung sounds: bilateral wheezing, diminished bases. On Duonebs q4h, solumedrol 40mg IV q8h. Dr. Levy notified of desat, new orders for CXR and ABG. Will continue to monitor closely. Next assessment in 2h."
+  },
+  {
+    "id": "note_002",
+    "source_type": "physician_round_verbal",
+    "raw_note": "Rounds note for bed 14, post-op day 2 from lap appy. Patient doing well overall. Afebrile since yesterday. Abd soft, mild tenderness at port sites, no rebound, no guarding. She's tolerating clears, wants to try full liquids. BM yesterday. Foley out this morning. WBC came down from 14 to 9.2, CRP still elevated at 48. Plan: advance diet, start oral Augmentin 875mg BID, discontinue IV, get her ambulating TID. If she keeps food down and pain controlled on PO meds, targeting discharge tomorrow morning. Family updated."
+  },
+  {
+    "id": "note_003",
+    "source_type": "icu_nurse_note",
+    "raw_note": "ICU note 1400 - Pt 55F, day 3 ARDS, intubated, on AC/VC 500/14/PEEP 8/FiO2 0.55. Sedated with propofol 20mcg/kg/min and fentanyl gtt 50mcg/hr. RASS -2. Vent settings adjusted this AM, P/F ratio improved from 145 to 198. Last ABG: pH 7.38, pCO2 42, pO2 118. BP 108/64 on norepinephrine 0.08mcg/kg/min - weaning trial this afternoon. CVP 10. Urine output 35ml/hr last 2h - borderline, will monitor. Family called, updated by Dr. Harel."
+  },
+  {
+    "id": "note_004",
+    "source_type": "nurse_handoff_verbal",
+    "raw_note": "Taking over bed 7, 82yo woman with new onset Afib with RVR, came in through ED around midnight. HR was 140s, gave 20mg IV dilt, came down to 90s. She's on a cardizem drip now at 5mg/hr. Rate controlled. BP fine, 122/70. Echo this morning showed EF 55%, no structural issues. Started on anticoag - Eliquis, first dose given at 8am. No chest pain, denies palpitations now. Denies SOB. K was 3.1 this morning, gave 40 KCl IV. Repeat lytes pending. Cardiology following, wants her on telemetry for 24h. Patient anxious about diagnosis, needs education."
+  },
+  {
+    "id": "note_005",
+    "source_type": "nurse_shift_note",
+    "raw_note": "2200 note, pt 71M, DKA admission day 1. BS on admit 542, AG 24. Now on insulin gtt per protocol - current rate 4 units/hr. Last glucose 1h ago: 218, AG closing at 16. IV fluids: LR at 250ml/hr. Foley in, UO good at 80ml/hr. K 3.4, replaced with 40mEq KCl IV - will recheck in 2h. Patient alert, less nauseated than on admission. Eating ice chips. No vomiting since 1800. BP 118/72 HR 88. Will transition to SubQ insulin when AG closed and patient tolerating PO. Endo consult tomorrow."
+  },
+  {
+    "id": "note_006",
+    "source_type": "physician_note_dictated",
+    "raw_note": "Progress note, 44yo female, day 5 of septic shock secondary to UTI/urosepsis. Blood cultures finalized - E. coli, sensitive to ceftriaxone. Antibiotics de-escalated from pip-tazo to ceftriaxone 2g q24h - day 2. Vasopressors off since yesterday. MAP holding above 65 without support. Lactate normalized at 1.1. WBC trending down 18 -> 12 -> 9 over past 3 days. UA still positive but follow-up culture pending. Patient mentating well, eating, up in chair BID. Foley removed. Plan: complete 7-day antibiotic course, follow up cultures, ID consult already in loop. Targeting step-down tomorrow if overnight stable."
+  },
+  {
+    "id": "note_007",
+    "source_type": "nurse_note_fragmented",
+    "raw_note": "Pt bed 3. 77M. CHF exac. Wt up 3.2kg from baseline. 2+ pitting edema bilat legs. Crackles bases. O2 2L sat 91%. Started lasix 40mg IV. UO 180ml first hour. BNP 3400 (baseline ~900). Digoxin level 1.2 - therapeutic. EKG done - no acute changes. Repeat BMP in AM. Low Na diet, fluid restrict 1.5L. Restrict ambulation for now. Cards aware."
+  },
+  {
+    "id": "note_008",
+    "source_type": "nurse_note_post_procedure",
+    "raw_note": "Post-cath note, 58yo M, 1h post right femoral cardiac catheterization. Cath showed 3-vessel disease - referred to CT surgery for CABG eval. Groin site: small hematoma, stable, no active bleeding, dressing clean dry intact. Pedal pulse 2+ bilat. Sensation intact. Patient on bed rest per protocol, HOB <30 degrees. Ate lunch, tolerated well. BP 134/82 HR 68 SR. IV site patent, running NS at 100ml/hr for hydration post-contrast. Creatinine pre-procedure 0.9. Wife at bedside, both emotional about surgical referral - social work notified."
+  },
+  {
+    "id": "note_009",
+    "source_type": "night_nurse_note",
+    "raw_note": "0300 note. Pt 33F post partum day 1, vaginal delivery. Fundus firm, midline at umbilicus. Lochia rubra, moderate. Perineal laceration repair intact, minimal swelling, ice pack applied. BP 148/96 at 0200 - high for her, baseline was 110s/70s throughout pregnancy. Repeated 15 min later 152/98. MgSO4 protocol initiated, loading dose given, now on 2g/hr maintenance. Foley inserted, UO 55ml/hr. Deep tendon reflexes 2+. No headache, no visual changes, no epigastric pain reported. OB fellow notified, reviewed orders. Continuous fetal monitoring discontinued - infant in room with partner."
+  },
+  {
+    "id": "note_010",
+    "source_type": "icu_round_verbal",
+    "raw_note": "Quick update on bed 11, trauma bay. 29M MVC, brought in 3h ago. GCS was 9 on scene, now 13 - improving. CT head: no intracranial bleed, small right frontal contusion. CT C-spine cleared. Chest CT: right rib 4-6 fractures, small right pneumothorax - chest tube placed in ED, draining well, 80ml bloody. Abdomen and pelvis CT: grade 2 liver lac, managed non-operatively per surgery. BP 98/60 on 1L bolus - responded, now 116/74. HR 110. Hgb 9.1, type and cross done. No transfusion yet. Pain management: dilaudid 0.5mg IV q4h PRN. Neuro and surgery both following. ICU admit for monitoring overnight."
+  }
+]

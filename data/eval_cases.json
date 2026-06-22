@@ -1,0 +1,195 @@
+[
+  {
+    "id": "eval_001",
+    "description": "Standard COPD exacerbation nurse note with complete vitals",
+    "raw_note": "0600 nursing note - Pt is 68yo M admitted 2 days ago for COPD exacerbation. Overnight c/o increased SOB and productive cough, yellow sputum. Pain 3/10 chest tightness. VS: HR 102, BP 138/88, RR 26, O2 sat 88% on 2L NC - increased to 4L, sat now 93%. Temp 38.1. Lung sounds: bilateral wheezing, diminished bases. On Duonebs q4h, solumedrol 40mg IV q8h. Dr. Levy notified of desat, new orders for CXR and ABG. Will continue to monitor closely. Next assessment in 2h.",
+    "expected": {
+      "subjective": {
+        "chief_complaint": "increased shortness of breath and productive cough",
+        "pain_score": "3/10",
+        "symptom_description_keywords": ["SOB", "cough", "yellow sputum", "chest tightness"]
+      },
+      "objective": {
+        "vital_signs_required": ["HR", "BP", "RR", "O2", "Temp"],
+        "hr_value": "102",
+        "rr_value": "26",
+        "exam_keywords": ["wheezing", "diminished"]
+      },
+      "assessment": {
+        "primary_keywords": ["COPD", "exacerbation"],
+        "acuity": "guarded"
+      },
+      "plan": {
+        "action_keywords": ["CXR", "ABG", "Levy"],
+        "monitoring_keywords": ["2h", "monitor", "O2", "sat"]
+      }
+    }
+  },
+  {
+    "id": "eval_002",
+    "description": "Post-op day 2 verbal round note — no vitals explicitly stated",
+    "raw_note": "Rounds note for bed 14, post-op day 2 from lap appy. Patient doing well overall. Afebrile since yesterday. Abd soft, mild tenderness at port sites, no rebound, no guarding. She's tolerating clears, wants to try full liquids. BM yesterday. Foley out this morning. WBC came down from 14 to 9.2, CRP still elevated at 48. Plan: advance diet, start oral Augmentin 875mg BID, discontinue IV, get her ambulating TID. If she keeps food down and pain controlled on PO meds, targeting discharge tomorrow morning.",
+    "expected": {
+      "subjective": {
+        "chief_complaint_keywords": ["post-op", "appendectomy", "lap appy"],
+        "patient_reported_changes_keywords": ["tolerating", "food", "BM"]
+      },
+      "objective": {
+        "exam_keywords": ["soft", "tenderness", "no rebound", "no guarding"],
+        "labs_required": ["WBC", "CRP"],
+        "wbc_value": "9.2"
+      },
+      "assessment": {
+        "primary_keywords": ["appendectomy", "post-op"],
+        "acuity": "stable"
+      },
+      "plan": {
+        "med_keywords": ["Augmentin", "875"],
+        "action_keywords": ["ambulating", "discharge", "diet"]
+      }
+    }
+  },
+  {
+    "id": "eval_003",
+    "description": "ICU ARDS patient on ventilator — device readings required",
+    "raw_note": "ICU note 1400 - Pt 55F, day 3 ARDS, intubated, on AC/VC 500/14/PEEP 8/FiO2 0.55. Sedated with propofol 20mcg/kg/min and fentanyl gtt 50mcg/hr. RASS -2. Vent settings adjusted this AM, P/F ratio improved from 145 to 198. Last ABG: pH 7.38, pCO2 42, pO2 118. BP 108/64 on norepinephrine 0.08mcg/kg/min - weaning trial this afternoon. CVP 10. Urine output 35ml/hr last 2h - borderline.",
+    "expected": {
+      "subjective": {
+        "chief_complaint_keywords": ["ARDS"],
+        "sedated_flag": true
+      },
+      "objective": {
+        "vital_signs_required": ["BP"],
+        "bp_value": "108/64",
+        "device_readings_required": ["PEEP", "FiO2", "RASS"],
+        "labs_required": ["pH", "pCO2", "pO2"]
+      },
+      "assessment": {
+        "primary_keywords": ["ARDS"],
+        "acuity": "critical"
+      },
+      "plan": {
+        "med_keywords": ["norepinephrine", "propofol", "fentanyl"],
+        "monitoring_keywords": ["urine", "vent", "weaning"]
+      }
+    }
+  },
+  {
+    "id": "eval_004",
+    "description": "Atrial fibrillation with RVR — rate control and anticoagulation focus",
+    "raw_note": "Taking over bed 7, 82yo woman with new onset Afib with RVR, came in through ED around midnight. HR was 140s, gave 20mg IV dilt, came down to 90s. She's on a cardizem drip now at 5mg/hr. Rate controlled. BP fine, 122/70. K was 3.1 this morning, gave 40 KCl IV. Repeat lytes pending. Cardiology following, wants her on telemetry for 24h. Patient anxious about diagnosis.",
+    "expected": {
+      "subjective": {
+        "chief_complaint_keywords": ["Afib", "RVR", "palpitations"],
+        "patient_reported_keywords": ["anxious", "denies"]
+      },
+      "objective": {
+        "vital_signs_required": ["HR", "BP"],
+        "hr_value": "90",
+        "labs_required": ["K"]
+      },
+      "assessment": {
+        "primary_keywords": ["Afib", "atrial fibrillation"],
+        "acuity": "guarded"
+      },
+      "plan": {
+        "med_keywords": ["cardizem", "diltiazem", "KCl", "Eliquis"],
+        "monitoring_keywords": ["telemetry", "lytes"]
+      }
+    }
+  },
+  {
+    "id": "eval_005",
+    "description": "DKA day 1 — insulin gtt and anion gap tracking",
+    "raw_note": "2200 note, pt 71M, DKA admission day 1. BS on admit 542, AG 24. Now on insulin gtt per protocol - current rate 4 units/hr. Last glucose 1h ago: 218, AG closing at 16. IV fluids: LR at 250ml/hr. Foley in, UO good at 80ml/hr. K 3.4, replaced with 40mEq KCl IV - will recheck in 2h. Patient alert, less nauseated than on admission. No vomiting since 1800.",
+    "expected": {
+      "subjective": {
+        "chief_complaint_keywords": ["DKA", "diabetic ketoacidosis"],
+        "symptom_keywords": ["nausea", "vomiting"]
+      },
+      "objective": {
+        "labs_required": ["glucose", "AG", "K"],
+        "glucose_value": "218",
+        "ag_value": "16"
+      },
+      "assessment": {
+        "primary_keywords": ["DKA"],
+        "acuity": "guarded"
+      },
+      "plan": {
+        "med_keywords": ["insulin", "KCl", "LR"],
+        "monitoring_keywords": ["glucose", "AG", "K", "UO"]
+      }
+    }
+  },
+  {
+    "id": "eval_006",
+    "description": "Septic shock recovery — antibiotic de-escalation note",
+    "raw_note": "Progress note, 44yo female, day 5 of septic shock secondary to UTI/urosepsis. Blood cultures finalized - E. coli, sensitive to ceftriaxone. Antibiotics de-escalated from pip-tazo to ceftriaxone 2g q24h - day 2. Vasopressors off since yesterday. MAP holding above 65 without support. Lactate normalized at 1.1. WBC trending down 18 -> 12 -> 9 over past 3 days. Patient mentating well, eating, up in chair BID. Foley removed. Targeting step-down tomorrow.",
+    "expected": {
+      "subjective": {
+        "chief_complaint_keywords": ["sepsis", "urosepsis", "UTI"]
+      },
+      "objective": {
+        "labs_required": ["WBC", "lactate"],
+        "lactate_value": "1.1",
+        "wbc_value": "9"
+      },
+      "assessment": {
+        "primary_keywords": ["septic shock", "E. coli", "urosepsis"],
+        "acuity": "stable"
+      },
+      "plan": {
+        "med_keywords": ["ceftriaxone"],
+        "action_keywords": ["step-down", "de-escalat"]
+      }
+    }
+  },
+  {
+    "id": "eval_007",
+    "description": "CHF exacerbation — fragmented/abbreviated nurse note style",
+    "raw_note": "Pt bed 3. 77M. CHF exac. Wt up 3.2kg from baseline. 2+ pitting edema bilat legs. Crackles bases. O2 2L sat 91%. Started lasix 40mg IV. UO 180ml first hour. BNP 3400 (baseline ~900). Digoxin level 1.2 - therapeutic. EKG done - no acute changes. Low Na diet, fluid restrict 1.5L. Cards aware.",
+    "expected": {
+      "subjective": {
+        "chief_complaint_keywords": ["CHF", "heart failure", "fluid"]
+      },
+      "objective": {
+        "vital_signs_required": ["O2"],
+        "exam_keywords": ["edema", "crackles"],
+        "labs_required": ["BNP", "digoxin"]
+      },
+      "assessment": {
+        "primary_keywords": ["CHF", "heart failure", "exacerbation"],
+        "acuity": "guarded"
+      },
+      "plan": {
+        "med_keywords": ["lasix", "furosemide"],
+        "monitoring_keywords": ["UO", "weight", "fluid"]
+      }
+    }
+  },
+  {
+    "id": "eval_008",
+    "description": "Post-partum hypertension — preeclampsia protocol with no prior diagnosis",
+    "raw_note": "0300 note. Pt 33F post partum day 1, vaginal delivery. BP 148/96 at 0200 - high for her, baseline 110s/70s throughout pregnancy. Repeated 15 min later 152/98. MgSO4 protocol initiated, loading dose given, now on 2g/hr maintenance. Foley inserted, UO 55ml/hr. Deep tendon reflexes 2+. No headache, no visual changes, no epigastric pain reported. OB fellow notified.",
+    "expected": {
+      "subjective": {
+        "chief_complaint_keywords": ["hypertension", "post partum", "preeclampsia"],
+        "symptom_keywords": ["no headache", "no visual"]
+      },
+      "objective": {
+        "vital_signs_required": ["BP"],
+        "bp_value": "152/98",
+        "exam_keywords": ["reflexes", "DTR"]
+      },
+      "assessment": {
+        "primary_keywords": ["hypertension", "preeclampsia", "post-partum"],
+        "acuity": "guarded"
+      },
+      "plan": {
+        "med_keywords": ["MgSO4", "magnesium"],
+        "monitoring_keywords": ["BP", "UO", "reflexes"]
+      }
+    }
+  }
+]
